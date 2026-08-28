@@ -1,0 +1,23 @@
+{
+  "theme_name": "Deep Navy & Teal Premium Analytics Theme",
+  "version": "2.0.0",
+  "colors": {
+    "background_dark": "#0B1220",
+    "secondary_background": "#151F2E",
+    "card_background": "#1C2938",
+    "primary_accent": "#14B8A6",
+    "secondary_accent": "#D4A72C",
+    "text_primary": "#F8FAFC",
+    "text_secondary": "#A7B0BE",
+    "border": "#2D3A4A",
+    "success": "#22C55E",
+    "warning": "#F59E0B",
+    "error": "#EF4444",
+    "movies_color": "#14B8A6",
+    "tv_shows_color": "#A7B0BE"
+  },
+  "typography": {
+    "heading_font": "Space Grotesk, sans-serif",
+    "body_font": "Plus Jakarta Sans, sans-serif"
+  }
+}
